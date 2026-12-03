@@ -1,5 +1,5 @@
 ---
-title:          "Building a Peltier-Cooled Cloud Chamber for Physics Outreach" 
+title:          "Implementing a video-tracking program and theoretical supersaturation models to characterize the performance of a diffusion cloud chamber" 
 date:           2026-11-23
 selected:       true
 abstract: >- 
@@ -8,5 +8,5 @@ cover: /assets/images/photos/TracksImageOne.jpeg
 authors:
   - Cameron Flaman
 links:
-  Presentation: "/download/CameronFlaman_ThesisInterimReport.pdf.zip"
+  Read: "/download/CameronFlaman_ThesisInterimReport.pdf.zip"
 ---
