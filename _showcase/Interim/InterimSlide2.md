@@ -6,7 +6,9 @@ height: 295px
 group: Cloud Chamber Thesis Interim Report
 images:
 - src: /assets/images/photos/TracksImageOne.jpg
+  desc: Particle trails recorded over a long trial with python open computer vision program.
 - src: /assets/images/photos/TracksImageThree.png
+  desc: Video-tracking performed on an empty chamber, possibly capturing cosmic muons.
 - src: /assets/images/photos/PCB.png
 ---
 
