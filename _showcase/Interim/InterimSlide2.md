@@ -10,6 +10,7 @@ images:
 - src: /assets/images/photos/TracksImageThree.png
   desc: Video-tracking performed on an empty chamber, possibly capturing cosmic muons.
 - src: /assets/images/photos/PCB.png
+  desc: Test PCB ohmic heater that I designed to maintain a stable top-temperature within the chamber.
 ---
 
 {% include widgets/carousel.html id=page.id images=page.images height=page.height %}
